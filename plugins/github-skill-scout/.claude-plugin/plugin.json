@@ -1,0 +1,8 @@
+{
+  "name": "github-skill-scout",
+  "version": "1.0.0",
+  "description": "Finds, verifies and ranks the best Claude skills, plugins and MCP servers on GitHub for your task, free or paid.",
+  "author": { "name": "WinPlayBox", "url": "https://winplaybox.in" },
+  "license": "MIT",
+  "keywords": ["claude-code", "skills", "plugins", "mcp", "github", "discovery"]
+}
