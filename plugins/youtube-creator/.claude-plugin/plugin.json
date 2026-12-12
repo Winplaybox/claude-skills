@@ -1,0 +1,21 @@
+{
+  "name": "youtube-creator",
+  "version": "1.0.1",
+  "description": "14 YouTube skills: scripts with scored hooks, title+thumbnail packaging, SEO, chapters, Shorts, retention analysis, viral research, channel audit, upload planning, comment replies and edit lists.",
+  "author": {
+    "name": "WinPlayBox",
+    "url": "https://winplaybox.in"
+  },
+  "homepage": "https://github.com/Winplaybox/claude-skills/tree/main/plugins/youtube-creator",
+  "repository": "https://github.com/Winplaybox/claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "creator",
+    "script",
+    "seo",
+    "shorts",
+    "retention",
+    "thumbnail"
+  ]
+}

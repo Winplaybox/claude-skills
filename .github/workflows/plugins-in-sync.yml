@@ -1,0 +1,23 @@
+name: Plugin folders in sync
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Regenerate plugins/*/skills from skills/
+        run: python3 scripts/sync-plugins.py
+      - name: Fail if plugins/ is out of date
+        run: |
+          git add -A plugins
+          git diff --cached --exit-code --stat -- plugins || {
+            echo "::error::plugins/ is out of date. Run: python3 scripts/sync-plugins.py and commit."
+            exit 1
+          }

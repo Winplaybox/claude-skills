@@ -126,13 +126,21 @@ All of them answer in the user's language, including Hindi and Hinglish. The Pyt
 | Path | Used by |
 |---|---|
 | `skills/<name>/SKILL.md` | Every agent (single source of truth) |
-| `.claude-plugin/marketplace.json` | Claude Code marketplace, `npx skills` |
+| `plugins/<plugin>/` | Claude Code plugins: one self-contained folder per plugin (`.claude-plugin/plugin.json`, README, LICENSE, icon, and copies of its skills). This is the folder to submit to the Claude plugin directory |
+| `.claude-plugin/marketplace.json` | Claude Code marketplace (points at `plugins/<plugin>`) |
+| `scripts/plugin-skills.json` | Which skills go into which Claude plugin |
 | `plugin.json` | Agent Plugins standard (Codex, Cursor, Antigravity) |
 | `.agents/plugins/marketplace.json` | Codex marketplace |
 | `.cursor-plugin/` | Cursor plugin and marketplace |
 | `gemini-extension.json` | Gemini CLI extension |
 
-To add a skill: create `skills/<new-skill>/SKILL.md`, then add a matching entry to `.claude-plugin/marketplace.json`. The other agents pick it up from `skills/` automatically.
+To change or add a skill:
+
+1. Edit or create `skills/<name>/SKILL.md`.
+2. For a new skill, add its name to a plugin in `scripts/plugin-skills.json` (for a new plugin, also add a `plugins/<plugin>/` folder with `.claude-plugin/plugin.json`, `README.md`, `LICENSE` and an entry in `.claude-plugin/marketplace.json`).
+3. Run `python3 scripts/sync-plugins.py` and commit. CI fails if `plugins/` is out of date.
+
+Codex, Gemini CLI, Cursor and Antigravity read `skills/` directly.
 
 ## Credits and license
 

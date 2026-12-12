@@ -1,0 +1,19 @@
+{
+  "name": "free-ai-animation-stack",
+  "version": "1.0.1",
+  "description": "Zero-budget pipeline for AI animated Shorts and Reels with free tools that are safe for a monetized channel.",
+  "author": {
+    "name": "WinPlayBox",
+    "url": "https://winplaybox.in"
+  },
+  "homepage": "https://github.com/Winplaybox/claude-skills/tree/main/plugins/free-ai-animation-stack",
+  "repository": "https://github.com/Winplaybox/claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "ai-video",
+    "animation",
+    "shorts",
+    "reels",
+    "free-tools"
+  ]
+}

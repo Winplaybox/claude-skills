@@ -1,0 +1,19 @@
+{
+  "name": "apple-design",
+  "version": "1.0.1",
+  "description": "Apple's interface and fluid-motion principles for the web: gestures, springs, sheets, materials, typography, reduced motion.",
+  "author": {
+    "name": "WinPlayBox",
+    "url": "https://winplaybox.in"
+  },
+  "homepage": "https://github.com/Winplaybox/claude-skills/tree/main/plugins/apple-design",
+  "repository": "https://github.com/Winplaybox/claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "ui",
+    "animation",
+    "apple",
+    "web"
+  ]
+}
