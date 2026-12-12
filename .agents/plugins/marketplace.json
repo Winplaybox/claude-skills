@@ -1,0 +1,12 @@
+{
+  "name": "winplaybox-skills",
+  "interface": { "displayName": "WinPlayBox Skills" },
+  "plugins": [
+    {
+      "name": "winplaybox-skills",
+      "source": { "source": "local", "path": "./" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

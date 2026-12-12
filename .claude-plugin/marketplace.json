@@ -1,11 +1,17 @@
 {
   "name": "winplaybox-skills",
   "owner": { "name": "WinPlayBox", "url": "https://winplaybox.in" },
+  "description": "Agent skills by WinPlayBox.",
   "plugins": [
     {
       "name": "github-skill-scout",
-      "source": "./plugins/github-skill-scout",
-      "description": "Finds, verifies and ranks the best Claude skills, plugins and MCP servers on GitHub for your task, free or paid."
+      "source": "./",
+      "skills": ["./skills/github-skill-scout"],
+      "version": "1.1.0",
+      "description": "Finds, verifies and ranks the best AI agent skills, plugins and MCP servers on GitHub for your task, free or paid.",
+      "author": { "name": "WinPlayBox", "url": "https://winplaybox.in" },
+      "license": "MIT",
+      "keywords": ["claude-code", "skills", "plugins", "mcp", "github", "discovery"]
     }
   ]
 }

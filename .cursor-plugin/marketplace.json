@@ -1,0 +1,8 @@
+{
+  "name": "winplaybox-skills",
+  "owner": { "name": "WinPlayBox" },
+  "metadata": { "description": "Agent skills by WinPlayBox.", "version": "1.1.0" },
+  "plugins": [
+    { "name": "winplaybox-skills", "source": "./", "description": "Finds, verifies and ranks the best AI agent skills, plugins and MCP servers on GitHub for your task, free or paid." }
+  ]
+}
