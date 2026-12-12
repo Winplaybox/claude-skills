@@ -18,12 +18,24 @@ Pick agents or install globally:
 npx skills add Winplaybox/claude-skills -a codex -a cursor -a gemini-cli -g
 ```
 
+Pick single skills:
+
+```bash
+npx skills add Winplaybox/claude-skills --skill yt-script --skill yt-package
+```
+
 ### Claude Code
 
 ```
 /plugin marketplace add Winplaybox/claude-skills
 /plugin install github-skill-scout@winplaybox-skills
+/plugin install youtube-creator@winplaybox-skills
+/plugin install free-ai-animation-stack@winplaybox-skills
+/plugin install apple-design@winplaybox-skills
+/plugin install mobile-native@winplaybox-skills
 ```
+
+Install only the plugins you want. `youtube-creator` bundles all 14 YouTube skills. On Claude Code 2.1.275 or later one line also works, for example `/plugin install youtube-creator --marketplace winplaybox/claude-skills`.
 
 ### Codex
 
@@ -56,19 +68,58 @@ Antigravity App and IDE: `npx skills add Winplaybox/claude-skills -a antigravity
 
 ### Manual
 
-Copy `skills/github-skill-scout/` into your agent's skills folder, for example `~/.claude/skills/`, `~/.agents/skills/` (Codex, Gemini CLI, Cursor) or `.agents/skills/` in a project.
+Copy any folder under `skills/` (for example `skills/yt-script/`, with its scripts) into your agent's skills folder, for example `~/.claude/skills/`, `~/.agents/skills/` (Codex, Gemini CLI, Cursor) or `.agents/skills/` in a project.
 
 ## Skills
+
+18 skills in 5 Claude Code plugins. Codex, Gemini CLI, Cursor and Antigravity install all of them as one `winplaybox-skills` plugin.
+
+### github-skill-scout
 
 | Skill | What it does |
 |---|---|
 | **github-skill-scout** | Asks FREE or PAID, then searches GitHub for the best agent skills, plugins and MCP servers for your task, checks stars, updates, license and cost, and gives a ranked comparison table. It never installs anything. |
 
-### Example
-
 > Find me the best free skills for Flutter
 
-It asks free or paid, the task and where you use it, then returns a top-10 table with score, "best for", install command and warnings.
+### youtube-creator (14 skills)
+
+| Skill | What it does |
+|---|---|
+| **yt-script** | Video script from a raw idea: hook options off 21 formulas, scored, then the full spoken script with retention beats. |
+| **yt-package** | Title and thumbnail written and linted as one pairing (truncation, duplication, vagueness). |
+| **yt-seo** | Description, tags and search text aimed at the query a real person types. |
+| **yt-chapters** | Chapters from a transcript, validated against YouTube's rules so they render. |
+| **yt-shorts** | Finds self-contained Shorts inside a long video and writes them. |
+| **yt-retention** | Reads a Studio audience-retention export, finds where viewers leave, says what to change. |
+| **yt-viral** | Ranks niche videos by how far each beat its own channel's median, then names the formula. |
+| **yt-audit** | Channel audit (packaging, consistency, first 15 seconds) that ends in one fix. |
+| **yt-plan** | Week or month upload plan sized to your real hours. |
+| **yt-comment** | Triages comments and drafts replies in the creator's voice. |
+| **yt-edit** | Edit decision list from a raw transcript: dead air, filler and retakes with timecodes. |
+| **yt-create** | All-in-one writing skill: script, packaging, SEO, chapters and Shorts modes. |
+| **yt-analyze** | All-in-one analysis skill: retention, viral research and audit modes. |
+| **yt-workflow** | All-in-one operations skill: upload plan, comment replies and edit list modes. |
+
+All of them answer in the user's language, including Hindi and Hinglish. The Python helpers (`hookscore.py`, `title.py`, `chapters.py`, `deadair.py`, `retention.py`, `swipe.py`) are plain Python 3 with no dependencies.
+
+### free-ai-animation-stack
+
+| Skill | What it does |
+|---|---|
+| **free-ai-animation-stack** | Zero-budget pipeline for Shorts and Reels that look like real 2D/3D animation: consistent characters, moving scenes, voice cloning, lip-sync, edit, using only free tools whose terms allow a monetized channel. |
+
+### apple-design
+
+| Skill | What it does |
+|---|---|
+| **apple-design** | Apple's interface and fluid-motion principles for the web: gestures, springs, sheets, translucent materials, typography, reduced motion. |
+
+### mobile-native
+
+| Skill | What it does |
+|---|---|
+| **mobile-native** | Makes a web app feel native on phones: sticky hover, tap flash, 100vh bug, input zoom, laggy taps, safe areas, carousels, theme-color. |
 
 ## Repo layout
 
@@ -83,6 +134,11 @@ It asks free or paid, the task and where you use it, then returns a top-10 table
 
 To add a skill: create `skills/<new-skill>/SKILL.md`, then add a matching entry to `.claude-plugin/marketplace.json`. The other agents pick it up from `skills/` automatically.
 
-## License
+## Credits and license
 
-MIT
+MIT. Some skills are adapted from other MIT-licensed work, and each of those folders keeps its own `LICENSE` with the original copyright:
+
+- `yt-*` skills: adapted from [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill), Copyright (c) 2026 Jake Schincariol
+- `apple-design`, `mobile-native`: adapted from [emilkowalski/skills](https://github.com/emilkowalski/skills), Copyright (c) 2026 Emil Kowalski
+
+Everything else: Copyright (c) 2026 WinPlayBox, see [LICENSE](LICENSE).

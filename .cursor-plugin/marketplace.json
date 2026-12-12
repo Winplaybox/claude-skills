@@ -1,8 +1,17 @@
 {
   "name": "winplaybox-skills",
-  "owner": { "name": "WinPlayBox" },
-  "metadata": { "description": "Agent skills by WinPlayBox.", "version": "1.1.0" },
+  "owner": {
+    "name": "WinPlayBox"
+  },
+  "metadata": {
+    "description": "Agent skills by WinPlayBox.",
+    "version": "1.2.0"
+  },
   "plugins": [
-    { "name": "winplaybox-skills", "source": "./", "description": "Finds, verifies and ranks the best AI agent skills, plugins and MCP servers on GitHub for your task, free or paid." }
+    {
+      "name": "winplaybox-skills",
+      "source": "./",
+      "description": "Agent skills by WinPlayBox: GitHub skill discovery, 14 YouTube creator skills, a free AI animation pipeline, Apple-style design and native-feeling mobile web."
+    }
   ]
 }

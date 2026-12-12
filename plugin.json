@@ -1,11 +1,25 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "winplaybox-skills",
-  "version": "1.1.0",
-  "description": "Agent skills by WinPlayBox. Finds, verifies and ranks the best AI agent skills, plugins and MCP servers on GitHub for your task, free or paid.",
-  "author": { "name": "WinPlayBox", "url": "https://winplaybox.in" },
+  "version": "1.2.0",
+  "description": "Agent skills by WinPlayBox: GitHub skill discovery, 14 YouTube creator skills, a free AI animation pipeline, Apple-style design and native-feeling mobile web.",
+  "author": {
+    "name": "WinPlayBox",
+    "url": "https://winplaybox.in"
+  },
   "homepage": "https://github.com/Winplaybox/claude-skills",
   "repository": "https://github.com/Winplaybox/claude-skills",
   "license": "MIT",
-  "keywords": ["agent-skills", "skills", "plugins", "mcp", "github", "discovery"]
+  "keywords": [
+    "agent-skills",
+    "ai-video",
+    "design",
+    "discovery",
+    "github",
+    "mcp",
+    "mobile",
+    "plugins",
+    "skills",
+    "youtube"
+  ]
 }
