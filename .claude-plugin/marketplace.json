@@ -1,103 +1,11 @@
 {
   "name": "winplaybox-skills",
-  "owner": {
-    "name": "WinPlayBox",
-    "url": "https://winplaybox.in"
-  },
-  "description": "Agent skills by WinPlayBox: GitHub skill discovery, YouTube creator workflow, free AI animation, and web UI polish.",
+  "owner": { "name": "WinPlayBox", "url": "https://winplaybox.in" },
   "plugins": [
     {
       "name": "github-skill-scout",
       "source": "./plugins/github-skill-scout",
-      "version": "1.1.1",
-      "description": "Finds, verifies and ranks the best AI agent skills, plugins and MCP servers on GitHub for your task, free or paid.",
-      "author": {
-        "name": "WinPlayBox",
-        "url": "https://winplaybox.in"
-      },
-      "license": "MIT",
-      "keywords": [
-        "claude-code",
-        "skills",
-        "plugins",
-        "mcp",
-        "github",
-        "discovery"
-      ]
-    },
-    {
-      "name": "youtube-creator",
-      "source": "./plugins/youtube-creator",
-      "version": "1.0.1",
-      "description": "14 YouTube skills: scripts with scored hooks, title+thumbnail packaging, SEO, chapters, Shorts, retention analysis, viral research, channel audit, upload planning, comment replies and edit lists.",
-      "author": {
-        "name": "WinPlayBox",
-        "url": "https://winplaybox.in"
-      },
-      "license": "MIT",
-      "keywords": [
-        "youtube",
-        "creator",
-        "script",
-        "seo",
-        "shorts",
-        "retention",
-        "thumbnail"
-      ]
-    },
-    {
-      "name": "free-ai-animation-stack",
-      "source": "./plugins/free-ai-animation-stack",
-      "version": "1.0.1",
-      "description": "Zero-budget pipeline for AI animated Shorts and Reels with free tools that are safe for a monetized channel.",
-      "author": {
-        "name": "WinPlayBox",
-        "url": "https://winplaybox.in"
-      },
-      "license": "MIT",
-      "keywords": [
-        "ai-video",
-        "animation",
-        "shorts",
-        "reels",
-        "free-tools"
-      ]
-    },
-    {
-      "name": "apple-design",
-      "source": "./plugins/apple-design",
-      "version": "1.0.1",
-      "description": "Apple's interface and fluid-motion principles for the web: gestures, springs, sheets, materials, typography, reduced motion.",
-      "author": {
-        "name": "WinPlayBox",
-        "url": "https://winplaybox.in"
-      },
-      "license": "MIT",
-      "keywords": [
-        "design",
-        "ui",
-        "animation",
-        "apple",
-        "web"
-      ]
-    },
-    {
-      "name": "mobile-native",
-      "source": "./plugins/mobile-native",
-      "version": "1.0.1",
-      "description": "Make a web app feel native on phones: sticky hover, tap flash, 100vh, input zoom, safe areas, carousels, theme-color.",
-      "author": {
-        "name": "WinPlayBox",
-        "url": "https://winplaybox.in"
-      },
-      "license": "MIT",
-      "keywords": [
-        "mobile",
-        "pwa",
-        "ui",
-        "web",
-        "css"
-      ]
+      "description": "Finds, verifies and ranks the best Claude skills, plugins and MCP servers on GitHub for your task, free or paid."
     }
   ]
 }
