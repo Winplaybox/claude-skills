@@ -1,6 +1,6 @@
 ---
 name: github-skill-scout
-description: Use when the user wants the best Claude/AI agent skills, plugins, or MCP servers from GitHub for a task: asks FREE or PAID first, then searches, ranks and shows a comparison table.
+description: "Use when the user wants the best Claude/AI agent skills, plugins, or MCP servers from GitHub for a task. Asks FREE or PAID first, then searches, ranks and shows a comparison table."
 ---
 
 # GitHub Skill Scout
@@ -14,7 +14,7 @@ Ask these before searching. Skip any the user already answered.
    - PAID = needs a paid API, SaaS plan or paid license (repo can still be public).
    - BOTH = show both, split into two tables.
 2. **What task is it for?** (e.g. video editing, SEO, Flutter, scraping, design). If blank, treat it as "general, top picks".
-3. **Where will you use it?** Claude Code / Claude.ai skills / Cursor / other MCP client. Default: Claude Code.
+3. **Where will you use it?** Claude Code / Claude.ai skills / Codex / Cursor / Gemini CLI / Antigravity / other MCP client. Default: Claude Code.
 
 Wait for the answer. Do not search before it.
 
